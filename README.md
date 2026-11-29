@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![俯瞰挪威特罗姆瑟的索马若伊大桥](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.webp)
-Today: [俯瞰挪威特罗姆瑟的索马若伊大桥](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.webp) - 掠过海面
+![奎雷英，特罗特尼什半岛，斯凯岛，苏格兰](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.webp)
+Today: [奎雷英，特罗特尼什半岛，斯凯岛，苏格兰](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.webp) - 滑移中的斯凯岛
 
 ## 接口
 
@@ -36,14 +36,14 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 ```json
 {
     "date": "2026-11-29",
-    "headline": "掠过海面",
-    "title": "俯瞰挪威特罗姆瑟的索马若伊大桥",
-    "description": "索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。",
-    "image_url": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg",
-    "main_text": "极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。"
+    "headline": "滑移中的斯凯岛",
+    "title": "奎雷英，特罗特尼什半岛，斯凯岛，苏格兰",
+    "description": "圣安德鲁日快乐！值此苏格兰节日，我们来欣赏斯凯岛上一片宛如异世的景观，它由古老的山体滑坡塑造。数百万年前，厚重的熔岩层覆盖在较软的黏土和岩石之上，随后逐渐向海边滑移，在斯凯岛最北端的特罗特尼什半岛留下陡坡、隐秘的高地和嶙峋的岩石。",
+    "image_url": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg",
+    "main_text": "相传圣鲁尔将圣安德鲁的圣物从希腊带到苏格兰，并在如今圣安德鲁斯镇附近遭遇海难。"
 }
 ```
 
-UpdateTime：2026-11-29 15:08:29
+UpdateTime：2026-11-30 00:53:19
