@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![帝企鹅，毛德皇后地，南极洲](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.webp)
-Today: [帝企鹅，毛德皇后地，南极洲](https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.webp) - 帝企鹅的家园
+![瓦莱塔历史名城，马耳他](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.webp)
+Today: [瓦莱塔历史名城，马耳他](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.webp) - 瓦莱塔的黎明
 
 ## 接口
 
@@ -35,15 +35,15 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-01",
-    "headline": "帝企鹅的家园",
-    "title": "帝企鹅，毛德皇后地，南极洲",
-    "description": "还有谁比这群帝企鹅更适合向我们送上南极洲日的祝福？它们是这片冰封大陆最具代表性的物种之一。人类在这里的活动仅限于科考站和考察任务，而帝企鹅早已学会适应南极洲严酷的气候。浓密的羽毛和厚厚的脂肪层帮它们御寒。这群善于合作的伙伴还懂得分享温暖：它们挤成一团，不断轮换位置，让每只企鹅都有机会待在最暖和的中央。",
-    "image_url": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
-    "main_text": "雄性帝企鹅将唯一的一枚蛋放在脚上孵化65至75天，期间禁食，直到雏鸟破壳。"
+    "date": "2026-12-02",
+    "headline": "瓦莱塔的黎明",
+    "title": "瓦莱塔历史名城，马耳他",
+    "description": "堡垒之城瓦莱塔高踞马耳他海岸，四周雄伟的城墙从地中海边拔地而起。",
+    "image_url": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg",
+    "main_text": "尽管瓦莱塔地处多丘陵的半岛，16世纪的军事工程师仍为这座城市规划了整齐的网格状街道。"
 }
 ```
 
-UpdateTime：2026-12-01 23:52:09
+UpdateTime：2026-12-02 21:46:52
