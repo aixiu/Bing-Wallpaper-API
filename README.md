@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "headline": "让野外的斑点身影长存",
     "title": "雌猎豹与幼崽，桑布鲁地区，肯尼亚",
     "description": "猎豹是世界上跑得最快的陆地动物，身体构造天生适合疾驰。它们身形修长，爪子可部分伸缩，长腿和长尾有助于保持平衡、抓牢地面并急速转弯。它们只需短短几秒就能从静止加速到每小时60英里（约97公里），比许多跑车还快。猎豹不会吼叫，而是通过啁啾声、呼噜声、低吼和尖叫交流；这些声音在数英里外也能听到。猎豹如此非凡，却也是世界上最濒危的大型猫科动物之一。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-04 02:00:56
+UpdateTime：2026-12-04 21:24:34
