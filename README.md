@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![阿波罗神庙，锡德古城，安塔利亚，土耳其](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.webp)
-Today: [阿波罗神庙，锡德古城，安塔利亚，土耳其](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.webp) - 历史的金色光芒
+![黎明时分的黇鹿，柴郡，英格兰](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.webp)
+Today: [黎明时分的黇鹿，柴郡，英格兰](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.webp) - 荒野的呼吸
 
 ## 接口
 
@@ -36,14 +36,14 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 ```json
 {
     "date": "2026-12-09",
-    "headline": "历史的金色光芒",
-    "title": "阿波罗神庙，锡德古城，安塔利亚，土耳其",
-    "description": "在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。",
-    "image_url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
-    "main_text": "在锡德古城的阿波罗神庙附近，锡德古城博物馆设于一座古浴场内，陈列着在城中及周边地区发掘的雕塑。"
+    "headline": "荒野的呼吸",
+    "title": "黎明时分的黇鹿，柴郡，英格兰",
+    "description": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。",
+    "image_url": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg",
+    "main_text": "黇鹿并非英国原生物种：罗马人将它们引入英国，诺曼征服之前它们又被重新引入。"
 }
 ```
 
-UpdateTime：2026-12-09 09:47:28
+UpdateTime：2026-12-10 07:20:45
