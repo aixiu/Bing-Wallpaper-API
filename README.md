@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![北极光下白雪覆盖的森林，莱维，拉普兰，芬兰](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.webp)
-Today: [北极光下白雪覆盖的森林，莱维，拉普兰，芬兰](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.webp) - 北极光之舞
+![阿波罗神庙，锡德古城，安塔利亚，土耳其](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.webp)
+Today: [阿波罗神庙，锡德古城，安塔利亚，土耳其](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.webp) - 历史的金色光芒
 
 ## 接口
 
@@ -35,15 +35,15 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-08",
-    "headline": "北极光之舞",
-    "title": "北极光下白雪覆盖的森林，莱维，拉普兰，芬兰",
-    "description": "在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。",
-    "image_url": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg",
-    "main_text": "在芬兰拉普兰，从统计数据来看，北极光活动在秋季和春季最活跃，尤其是在春分和秋分前后。"
+    "date": "2026-12-09",
+    "headline": "历史的金色光芒",
+    "title": "阿波罗神庙，锡德古城，安塔利亚，土耳其",
+    "description": "在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。",
+    "image_url": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg",
+    "main_text": "在锡德古城的阿波罗神庙附近，锡德古城博物馆设于一座古浴场内，陈列着在城中及周边地区发掘的雕塑。"
 }
 ```
 
-UpdateTime：2026-12-08 18:47:48
+UpdateTime：2026-12-09 09:47:28
