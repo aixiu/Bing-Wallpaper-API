@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "headline": "荒野的呼吸",
     "title": "黎明时分的黇鹿，柴郡，英格兰",
     "description": "在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-10 07:20:45
+UpdateTime：2026-12-10 22:16:13
