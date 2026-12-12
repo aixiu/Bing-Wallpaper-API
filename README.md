@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![一品红植株](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.webp)
-Today: [一品红植株](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.webp) - 礼赞节日宠儿
+![夕阳下的冰岛马](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.webp)
+Today: [夕阳下的冰岛马](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.webp) - 身形虽小，强健坚韧
 
 ## 接口
 
@@ -36,14 +36,14 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 ```json
 {
     "date": "2026-12-12",
-    "headline": "礼赞节日宠儿",
-    "title": "一品红植株",
-    "description": "乍看之下，我们仿佛正凝视着一朵硕大红花的花心，但这株喜气洋洋的盆栽植物并非看上去那样。一品红的红色“花瓣”其实是一种特殊的叶片，叫作苞片，它们环绕着中央细小的花朵。",
-    "image_url": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
-    "main_text": "阿兹特克人曾用一品红制作红色染料，也将其用作退烧药。"
+    "headline": "身形虽小，强健坚韧",
+    "title": "夕阳下的冰岛马",
+    "description": "冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。",
+    "image_url": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg",
+    "main_text": "公元982年，冰岛禁止进口其他品种的马。"
 }
 ```
 
-UpdateTime：2026-12-12 09:24:13
+UpdateTime：2026-12-13 07:58:04
