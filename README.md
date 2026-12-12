@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.webp)
-Today: [喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.webp) - 礼赞大自然的巨人
+![一品红植株](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.webp)
+Today: [一品红植株](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.webp) - 礼赞节日宠儿
 
 ## 接口
 
@@ -35,15 +35,15 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-11",
-    "headline": "礼赞大自然的巨人",
-    "title": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度",
-    "description": "欢迎来到喜马拉雅山脉。这里不仅坐落着世界上一些最高的山峰，还生活着逾5000万人。这条山脉绵延约1500英里，横跨五个国家；从山麓的热带气候区，到珠穆朗玛峰和乔戈里峰（K2）严酷而冰封的峰顶，气温变化极大。这片壮观的山脉也是多条大河与数千条冰川的源头。然而，随着气候变化，冰川不断消融，冰川湖也越来越不稳定，给山区居民带来了新的危险。",
-    "image_url": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg",
-    "main_text": "联合国自2003年以来每年于12月11日纪念国际山岳日，以唤起人们对山区社区和生态系统的关注。"
+    "date": "2026-12-12",
+    "headline": "礼赞节日宠儿",
+    "title": "一品红植株",
+    "description": "乍看之下，我们仿佛正凝视着一朵硕大红花的花心，但这株喜气洋洋的盆栽植物并非看上去那样。一品红的红色“花瓣”其实是一种特殊的叶片，叫作苞片，它们环绕着中央细小的花朵。",
+    "image_url": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg",
+    "main_text": "阿兹特克人曾用一品红制作红色染料，也将其用作退烧药。"
 }
 ```
 
-UpdateTime：2026-12-11 16:00:05
+UpdateTime：2026-12-12 09:24:13
