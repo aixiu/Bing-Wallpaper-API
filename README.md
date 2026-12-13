@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "headline": "身形虽小，强健坚韧",
     "title": "夕阳下的冰岛马",
     "description": "冬天来临，这些冰岛马凭借短小却有力的步伐从容应对寒意。厚实的被毛和紧凑的体型，让它们在故乡经受住了数百年的强风与暴风雪。它们步履稳健，能穿越险峻地形：既能涉过冰川河流，也能驮着骑手走过冰岛的熔岩原和高地山谷。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-13 07:58:04
+UpdateTime：2026-12-13 21:11:27
