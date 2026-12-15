@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.webp)
-Today: [暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.webp) - 观鸟爱好者，集合！
+![圣诞集市，拉芬纳峡谷，黑森林，德国](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.webp)
+Today: [圣诞集市，拉芬纳峡谷，黑森林，德国](https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.webp) - 黑森林中的璀璨灯火
 
 ## 接口
 
@@ -35,15 +35,15 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-14",
-    "headline": "观鸟爱好者，集合！",
-    "title": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国",
-    "description": "一只白腰朱顶雀落在桤木枝上寻找食物，为这幅冬日景象增添了一抹亮色。在北方食物匮乏的某些年份，这些体型小巧的冬季雀鸟会大群飞抵加拿大各地和美国北部。人们有时能在自家后院的喂鸟器旁看到它们；它们也是眼光敏锐的观鸟爱好者在今天开始的奥杜邦圣诞节鸟类统计中追踪的数百种鸟类之一。这项活动汇集了数千名志愿者，他们在12月14日至1月5日之间，选定所在地区指定的一天，记录自己看到或听到的每一种鸟。从美洲隼到斑尾鵟，数百种鸟类都会被纳入统计，帮助人们追踪鸟类种群数量和迁徙模式。",
-    "image_url": "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg",
-    "main_text": "白腰朱顶雀在北极地区筑巢；在种群数量激增或食物短缺引发的鸟类大量迁入年份，它们会成群抵达加拿大和美国北部。"
+    "date": "2026-12-15",
+    "headline": "黑森林中的璀璨灯火",
+    "title": "圣诞集市，拉芬纳峡谷，黑森林，德国",
+    "description": "其他圣诞集市多设在商店和教堂环绕的城镇广场，而今天图片中的集市则坐落在德国西南部巴登-符腾堡州拉芬纳峡谷陡峭而林木葱郁的山坡间。这个小集市依偎在黑森林腹地一座高耸的铁路高架桥拱券下，商贩在此售卖木制玩具、布谷鸟钟和其他当地手工艺品。美食爱好者可以循着香气来到摆满黑森林特色美食的摊位，品尝暖心美食，再喝上一杯热红酒、热巧克力或苹果酒。夜幕降临后，拉芬纳桥的拱券亮起不同颜色的灯光，为这片节日景象增添光彩；火车尚未隆隆驶过头顶，汽笛声便已沿峡谷回荡，宣告它的到来。",
+    "image_url": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg",
+    "main_text": "德国黑森林的拉文纳峡谷圣诞集市旁，是一座高40米、属于地狱谷铁路的铁路高架桥。"
 }
 ```
 
-UpdateTime：2026-12-14 14:19:10
+UpdateTime：2026-12-15 12:56:40
