@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![第一只见川桥梁，福岛县，日本](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.webp)
-Today: [第一只见川桥梁，福岛县，日本](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.webp) - 沿途皆是风景
+![韦内雷港，拉斯佩齐亚，意大利](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.webp)
+Today: [韦内雷港，拉斯佩齐亚，意大利](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.webp) - 灵感闪耀的光芒
 
 ## 接口
 
@@ -36,14 +36,14 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 ```json
 {
     "date": "2026-12-17",
-    "headline": "沿途皆是风景",
-    "title": "第一只见川桥梁，福岛县，日本",
-    "description": "欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。",
-    "image_url": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg",
-    "main_text": "2011年7月的暴雨导致只见线部分路段停运；2022年10月1日，该线恢复全线运行。"
+    "headline": "灵感闪耀的光芒",
+    "title": "韦内雷港，拉斯佩齐亚，意大利",
+    "description": "今天的图片中，坐落于意大利西北部海岸的韦内雷港，一排排色彩缤纷的滨水建筑在节日灯光下熠熠生辉。圣彼得教堂俯瞰利古里亚海，历史悠久的多里亚城堡则守望着村镇；停泊成排船只的港湾中，村镇的倒影随波闪烁。韦内雷港位于诗人湾边缘，这片海湾因长久以来从这段如画海岸线汲取灵感的作家和艺术家而得名。几个世纪以来，这座海滨村镇的风貌深受地中海影响，融自然之美与海岸文化于一体。到了12月，节日季又为这片海岸增添了几分光彩。",
+    "image_url": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg",
+    "main_text": "韦内雷港与附近的五渔村同属一处联合国教科文组织世界遗产文化景观，于1997年列入《世界遗产名录》。"
 }
 ```
 
-UpdateTime：2026-12-17 23:00:02
+UpdateTime：2026-12-18 04:30:00
