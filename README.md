@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "headline": "沿途皆是风景",
     "title": "第一只见川桥梁，福岛县，日本",
     "description": "欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-17 02:51:41
+UpdateTime：2026-12-17 13:39:07
