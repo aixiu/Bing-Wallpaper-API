@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![两只正在爬树的大熊猫，四川省，中国](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.webp)
-Today: [两只正在爬树的大熊猫，四川省，中国](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.webp) - 黑白相映的冬天
+![哈姆诺伊上空的北极光，挪威](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.webp)
+Today: [哈姆诺伊上空的北极光，挪威](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.webp) - 温暖极夜
 
 ## 接口
 
@@ -36,14 +36,14 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 ```json
 {
     "date": "2026-12-19",
-    "headline": "黑白相映的冬天",
-    "title": "两只正在爬树的大熊猫，四川省，中国",
-    "description": "今天图片中的两只大熊猫置身冬日雪景，四周雪花纷飞，黑白分明的皮毛格外醒目。多年来，大熊猫在熊类演化谱系中的位置一直令科学家困惑。它们的面部斑纹、行为和其他特征与浣熊有相似之处，曾使人们质疑大熊猫是否与浣熊亲缘关系更近；但遗传学研究证实，大熊猫是真正的熊，与北极熊、棕熊和黑熊同属熊科。与某些熊类亲戚不同，大熊猫不冬眠，全年保持活动。这些标志性的熊类原生于中国中部的山地森林，也擅长攀爬，能够凭借强健的四肢和锋利的爪子在树上行动。",
-    "image_url": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg",
-    "main_text": "大熊猫增大的腕骨像可对握的拇指一样发挥作用，帮助它抓握每天食用的竹子。"
+    "headline": "温暖极夜",
+    "title": "哈姆诺伊上空的北极光，挪威",
+    "description": "绿色光带在挪威罗弗敦群岛上空舞动，照亮了白雪覆盖的群峰与深色海水之间的渔村哈姆诺伊（Hamnøy）。在今天的图片中，传统渔民小屋点亮了海岸线，映照出当地数百年来由渔业传统塑造的生活方式。冬至前后，群岛会迎来极夜，太阳连续数周停留在地平线以下。虽然夜空中可能出现北极光，但柔和的暮光也会持续数小时，为大地染上蓝色、粉色、橙色和紫色。在陡峭的山峦与绚丽的极光之下，这座渔村体现了罗弗敦群岛居民与大海之间绵延至今的深厚联系。",
+    "image_url": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg",
+    "main_text": "极光的绿色光芒来自地球高层大气中的氧；来自太空的带电粒子使氧受激发光。"
 }
 ```
 
-UpdateTime：2026-12-19 22:00:38
+UpdateTime：2026-12-20 03:44:13
