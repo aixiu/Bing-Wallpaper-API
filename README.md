@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "headline": "班夫的美景",
     "title": "梦莲湖，班夫国家公园，加拿大",
     "description": "梦莲湖坐落于班夫国家公园群峰之间，是加拿大最迷人的山间景观之一。冰川融水汇入湖中，使湖水呈现鲜亮的蓝绿色；高耸的十峰谷群峰环绕四周。冰川融水携带的细小岩石颗粒散射阳光，造就了湖水独特的色彩。站在湖岸，云杉和冷杉林为眼前的景色勾勒出边框；沿着徒步小径，还可以从不同角度欣赏周围的加拿大落基山脉。这是一幅由冰、岩石与岁月共同雕琢的画卷。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-21 03:57:05
+UpdateTime：2026-12-21 13:18:44
