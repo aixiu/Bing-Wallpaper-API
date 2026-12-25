@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "headline": "节日快乐！",
     "title": "冬日里的驯鹿，拉普兰大区，芬兰",
     "description": "这只小驯鹿从芬兰拉普兰大区的树林里探出头来，走在结冰的地面上也毫不费力。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-25 05:14:46
+UpdateTime：2026-12-25 13:45:47
