@@ -2,8 +2,8 @@
 
 > 数据缓存开始时间: 2022/11/1
 
-![冬日里的驯鹿，拉普兰大区，芬兰](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.webp)
-Today: [冬日里的驯鹿，拉普兰大区，芬兰](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.webp) - 节日快乐！
+![峰区国家公园，德比郡，英格兰](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.webp)
+Today: [峰区国家公园，德比郡，英格兰](https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.webp) - 去户外透透气
 
 ## 接口
 
@@ -36,14 +36,14 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 ```json
 {
     "date": "2026-12-25",
-    "headline": "节日快乐！",
-    "title": "冬日里的驯鹿，拉普兰大区，芬兰",
-    "description": "这只小驯鹿从芬兰拉普兰大区的树林里探出头来，走在结冰的地面上也毫不费力。",
-    "image_url": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.webp",
-    "image_url_jpg": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
-    "image_url_uhd": "https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg",
-    "main_text": "驯鹿是鹿科中唯一雌雄通常都长角的动物，不过成年雌鹿的角比成年雄鹿的小。"
+    "headline": "去户外透透气",
+    "title": "峰区国家公园，德比郡，英格兰",
+    "description": "先松一口气。圣诞节已经过去，周末也到了，正好放松一下、缓缓劲，再享用些节日剩下的美食。在英国、加拿大等国，12月26日是节礼日，人们会看体育比赛、逛商店，也会和家人共度时光。关于节日名称的由来，有好几种说法。其中一种流传较广的说法是，过去富人有把礼物装在盒子里送给家仆或有需要的人的传统。",
+    "image_url": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.webp",
+    "image_url_jpg": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+    "image_url_uhd": "https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg",
+    "main_text": "1951年4月17日，峰区国家公园正式设立，成为英国首个国家公园。"
 }
 ```
 
-UpdateTime：2026-12-25 23:38:09
+UpdateTime：2026-12-26 05:15:38
