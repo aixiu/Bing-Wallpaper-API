@@ -35,7 +35,7 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 
 ```json
 {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "headline": "去户外透透气",
     "title": "峰区国家公园，德比郡，英格兰",
     "description": "先松一口气。圣诞节已经过去，周末也到了，正好放松一下、缓缓劲，再享用些节日剩下的美食。在英国、加拿大等国，12月26日是节礼日，人们会看体育比赛、逛商店，也会和家人共度时光。关于节日名称的由来，有好几种说法。其中一种流传较广的说法是，过去富人有把礼物装在盒子里送给家仆或有需要的人的传统。",
@@ -46,4 +46,4 @@ https://aixiu.github.io/Bing-Wallpaper-API/<year>/<month>/<day>.json
 }
 ```
 
-UpdateTime：2026-12-26 05:15:38
+UpdateTime：2026-12-26 13:40:06
